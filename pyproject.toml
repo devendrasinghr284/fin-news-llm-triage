@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fin-news-llm-triage"
+version = "1.0.0"
+description = "LLM-Based Financial News Summarization & Risk Triage pipeline with deterministic offline execution, optional Google Gemini API integration via GEMINI_API_KEY, schema/citation hallucination guardrails, and analyst triage exports."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Devendra Singh Rajawat", email = "devendrasinghr284@users.noreply.github.com" },
+]
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+gemini = [
+    "google-genai>=1.0.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+fin-news-triage = "src.news_triage_pipeline:main"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

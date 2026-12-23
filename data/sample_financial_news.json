@@ -1,0 +1,86 @@
+[
+  {
+    "news_id": "NEWS-2026-001",
+    "published_at": "2026-12-18T08:30:00Z",
+    "source_type": "Rating_Agency_Release",
+    "headline": "Kaveri FinServe NBFC downgraded two notches to BBB+ on microfinance credit stress",
+    "body_text": "Credit rating agency SovereignRatings downgraded Kaveri FinServe NBFC senior secured NCDs from AA- to BBB+ with a Negative outlook. Unsecured microfinance 90+ DPD delinquencies jumped from 2.9% to 7.4% in Q3 following regional collection disruptions and tighter rural liquidity."
+  },
+  {
+    "news_id": "NEWS-2026-002",
+    "published_at": "2026-12-18T10:15:00Z",
+    "source_type": "Money_Market_Wire",
+    "headline": "Horizon MicroCredit NBFC faces commercial paper rollover shortfall and draws backup lines",
+    "body_text": "Horizon MicroCredit NBFC disclosed a INR 340 Cr commercial paper rollover shortfall after money-market funds curtailed short-term NBFC limits. Funding spreads widened by 240 bps week-on-week, forcing the lender to draw emergency bank credit lines to meet December maturities."
+  },
+  {
+    "news_id": "NEWS-2026-003",
+    "published_at": "2026-12-19T06:45:00Z",
+    "source_type": "Regulatory_Enforcement",
+    "headline": "Narmada Commercial Bank hit with INR 18.5 Cr monetary penalty and co-lending curb",
+    "body_text": "The central banking supervisor imposed an INR 18.5 Cr monetary penalty on Narmada Commercial Bank and ordered an immediate temporary suspension of new co-lending originations. Supervisory inspection flagged material IRACP NPA classification delays and incomplete KYC remediation across digital accounts."
+  },
+  {
+    "news_id": "NEWS-2026-004",
+    "published_at": "2026-12-19T14:20:00Z",
+    "source_type": "Exchange_Filing",
+    "headline": "Trident Logistics & Ports flags Q4 DSCR covenant breach risk in lender update",
+    "body_text": "In a statutory exchange filing, Trident Logistics & Ports disclosed that trailing 12-month DSCR dropped to 1.04x against a 1.20x senior term-loan covenant threshold. Management initiated waiver talks with consortium lenders ahead of scheduled January principal amortization."
+  },
+  {
+    "news_id": "NEWS-2026-005",
+    "published_at": "2026-12-20T07:50:00Z",
+    "source_type": "Corporate_Governance_Wire",
+    "headline": "Indus Retail Housing Finance CFO resigns abruptly citing provisioning methodology differences",
+    "body_text": "Indus Retail Housing Finance announced the immediate resignation of its Chief Financial Officer without an interim replacement named. Board minutes cited unresolved disagreements over ECL Stage 2 management overlays and restructured mortgage asset classification."
+  },
+  {
+    "news_id": "NEWS-2026-006",
+    "published_at": "2026-12-20T11:10:00Z",
+    "source_type": "Credit_Market_Alert",
+    "headline": "Surya Power & Grid Ltd. defers INR 420 Cr vendor payables amid working-capital freeze",
+    "body_text": "Surya Power & Grid Ltd. informed suppliers that INR 420 Cr of equipment payables will be deferred by 90 days due to delayed state distribution utility receivables. Working-capital utilization reached 97% of sanctioned bank limits with severe cash conversion strain."
+  },
+  {
+    "news_id": "NEWS-2026-007",
+    "published_at": "2026-12-21T09:05:00Z",
+    "source_type": "Rating_Agency_Release",
+    "headline": "Deccan Metro Realty Corp. credit rating cut to BB+ on stalled commercial lease absorption",
+    "body_text": "Rating analysts downgraded Deccan Metro Realty Corp. long-term bank facilities from BBB to BB+ citing slow occupancy ramp-up in flagship commercial towers. Debt-to-EBITDA leverage climbed to 6.3x while escrow collections narrowed interest coverage buffers."
+  },
+  {
+    "news_id": "NEWS-2026-008",
+    "published_at": "2026-12-21T15:30:00Z",
+    "source_type": "Rating_Agency_Release",
+    "headline": "Vanguardia Infrastructure Ltd. placed on Rating Watch Negative over toll concession dispute",
+    "body_text": "Vanguardia Infrastructure Ltd. was placed on Rating Watch Negative pending arbitration on a disputed state highway toll concession. Existing debt service reserve balances cover six months of coupon obligations, mitigating immediate liquidity pressure."
+  },
+  {
+    "news_id": "NEWS-2026-009",
+    "published_at": "2026-12-22T08:00:00Z",
+    "source_type": "Regulatory_Enforcement",
+    "headline": "Apex Steel & Alloys fined INR 1.2 Cr for delayed disclosure of related-party guarantee",
+    "body_text": "The securities regulator imposed a INR 1.2 Cr administrative fine on Apex Steel & Alloys for a 45-day disclosure delay regarding a subsidiary performance guarantee. No operational disruption or bank debt repayment default was reported."
+  },
+  {
+    "news_id": "NEWS-2026-010",
+    "published_at": "2026-12-22T12:40:00Z",
+    "source_type": "Audit_Filing",
+    "headline": "Atlas Agro Commodities statutory auditor notes emphasis-of-matter on warehouse inventory",
+    "body_text": "Statutory auditors for Atlas Agro Commodities included an emphasis-of-matter paragraph highlighting delayed physical verification of seasonal grain stocks at three regional warehouses. Credit lines remain standard with scheduled stock audit completion in January."
+  },
+  {
+    "news_id": "NEWS-2026-011",
+    "published_at": "2026-12-23T07:15:00Z",
+    "source_type": "Earnings_Release",
+    "headline": "Meridian Tech Solutions posts steady 8.2% YoY Q3 revenue growth with net-cash balance sheet",
+    "body_text": "Meridian Tech Solutions reported Q3 revenue growth of 8.2% YoY and maintained FY27 operating margin guidance at 21.5%. The company holds INR 1,850 Cr in unencumbered cash with zero funded bank debt."
+  },
+  {
+    "news_id": "NEWS-2026-012",
+    "published_at": "2026-12-23T09:45:00Z",
+    "source_type": "Rating_Agency_Release",
+    "headline": "Aegis Pharma Industries affirms AA stable rating on steady 19.4% EBITDA margin",
+    "body_text": "Aegis Pharma Industries retained its AA Stable rating following annual surveillance review backed by diversified export formulations and a 19.4% EBITDA margin. Liquidity remains strong with undrawn revolving working-capital headroom."
+  }
+]

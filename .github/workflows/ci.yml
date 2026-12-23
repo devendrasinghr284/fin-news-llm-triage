@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  offline-triage-and-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run financial news triage pipeline in deterministic offline mode
+        run: |
+          python src/news_triage_pipeline.py --mode offline
+          test -s data/sample_financial_news.json
+          test -s data/triage_alerts.json
+          test -s data/triage_alerts.csv
+          test -s data/triage_summary_report.json
+
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run offline pytest suite
+        run: |
+          pytest -q

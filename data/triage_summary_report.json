@@ -1,0 +1,116 @@
+{
+  "evaluation_metrics": {
+    "citation_grounding_rate": 1.0,
+    "entity_accuracy": 1.0,
+    "guardrail_pass_rate": 1.0,
+    "high_severity_f1": 1.0,
+    "high_severity_precision": 1.0,
+    "high_severity_recall": 1.0,
+    "overall_severity_accuracy": 1.0,
+    "queue_counts": {
+      "BAU_MONITORING_LOG": 2,
+      "IMMEDIATE_CREDIT_DESK_ESCALATION": 7,
+      "WATCHLIST_ANALYST_REVIEW": 3
+    },
+    "risk_category_accuracy": 1.0,
+    "schema_validity_rate": 1.0,
+    "sector_counts": {
+      "Agri_Commodities": 1,
+      "Banking": 1,
+      "IT_Services": 1,
+      "Infrastructure": 1,
+      "Logistics": 1,
+      "Metals_Mining": 1,
+      "NBFC": 3,
+      "Pharma": 1,
+      "Power_Utilities": 1,
+      "Real_Estate": 1
+    },
+    "severity_counts": {
+      "HIGH": 7,
+      "LOW": 2,
+      "MEDIUM": 3
+    },
+    "total_items": 12
+  },
+  "high_priority_escalations": [
+    {
+      "concise_summary": "[HIGH] Kaveri FinServe NBFC (NBFC) flagged under CREDIT_DOWNGRADE: Credit rating agency SovereignRatings downgraded Kaveri FinServe NBFC senior secured NCDs from AA- to BBB+ with a Negative outlook.",
+      "entity": "Kaveri FinServe NBFC",
+      "news_id": "NEWS-2026-001",
+      "risk_category": "CREDIT_DOWNGRADE",
+      "sector": "NBFC",
+      "sentiment_score": -0.82,
+      "sla_hours": 4,
+      "source_citation": "Credit rating agency SovereignRatings downgraded Kaveri FinServe NBFC senior secured NCDs from AA- to BBB+ with a Negative outlook."
+    },
+    {
+      "concise_summary": "[HIGH] Horizon MicroCredit NBFC (NBFC) flagged under LIQUIDITY_STRESS: Horizon MicroCredit NBFC disclosed a INR 340 Cr commercial paper rollover shortfall after money-market funds curtailed short-term NBFC limits.",
+      "entity": "Horizon MicroCredit NBFC",
+      "news_id": "NEWS-2026-002",
+      "risk_category": "LIQUIDITY_STRESS",
+      "sector": "NBFC",
+      "sentiment_score": -0.82,
+      "sla_hours": 4,
+      "source_citation": "Horizon MicroCredit NBFC disclosed a INR 340 Cr commercial paper rollover shortfall after money-market funds curtailed short-term NBFC limits."
+    },
+    {
+      "concise_summary": "[HIGH] Narmada Commercial Bank (Banking) flagged under REGULATORY_PENALTY: The central banking supervisor imposed an INR 18.5 Cr monetary penalty on Narmada Commercial Bank and ordered an immediate temporary suspension of new co-lending originations.",
+      "entity": "Narmada Commercial Bank",
+      "news_id": "NEWS-2026-003",
+      "risk_category": "REGULATORY_PENALTY",
+      "sector": "Banking",
+      "sentiment_score": -0.74,
+      "sla_hours": 4,
+      "source_citation": "The central banking supervisor imposed an INR 18.5 Cr monetary penalty on Narmada Commercial Bank and ordered an immediate temporary suspension of new co-lending originations."
+    },
+    {
+      "concise_summary": "[HIGH] Trident Logistics & Ports (Logistics) flagged under COVENANT_DEFAULT: In a statutory exchange filing, Trident Logistics & Ports disclosed that trailing 12-month DSCR dropped to 1.04x against a 1.20x senior term-loan covenant threshold.",
+      "entity": "Trident Logistics & Ports",
+      "news_id": "NEWS-2026-004",
+      "risk_category": "COVENANT_DEFAULT",
+      "sector": "Logistics",
+      "sentiment_score": -0.82,
+      "sla_hours": 4,
+      "source_citation": "In a statutory exchange filing, Trident Logistics & Ports disclosed that trailing 12-month DSCR dropped to 1.04x against a 1.20x senior term-loan covenant threshold."
+    },
+    {
+      "concise_summary": "[HIGH] Indus Retail Housing Finance (NBFC) flagged under GOVERNANCE_SIGNAL: Indus Retail Housing Finance announced the immediate resignation of its Chief Financial Officer without an interim replacement named.",
+      "entity": "Indus Retail Housing Finance",
+      "news_id": "NEWS-2026-005",
+      "risk_category": "GOVERNANCE_SIGNAL",
+      "sector": "NBFC",
+      "sentiment_score": -0.74,
+      "sla_hours": 4,
+      "source_citation": "Indus Retail Housing Finance announced the immediate resignation of its Chief Financial Officer without an interim replacement named."
+    },
+    {
+      "concise_summary": "[HIGH] Surya Power & Grid Ltd. (Power_Utilities) flagged under LIQUIDITY_STRESS: Working-capital utilization reached 97% of sanctioned bank limits with severe cash conversion strain.",
+      "entity": "Surya Power & Grid Ltd.",
+      "news_id": "NEWS-2026-006",
+      "risk_category": "LIQUIDITY_STRESS",
+      "sector": "Power_Utilities",
+      "sentiment_score": -0.82,
+      "sla_hours": 4,
+      "source_citation": "Working-capital utilization reached 97% of sanctioned bank limits with severe cash conversion strain."
+    },
+    {
+      "concise_summary": "[HIGH] Deccan Metro Realty Corp. (Real_Estate) flagged under CREDIT_DOWNGRADE: Rating analysts downgraded Deccan Metro Realty Corp. long-term bank facilities from BBB to BB+ citing slow occupancy ramp-up in flagship commercial towers.",
+      "entity": "Deccan Metro Realty Corp.",
+      "news_id": "NEWS-2026-007",
+      "risk_category": "CREDIT_DOWNGRADE",
+      "sector": "Real_Estate",
+      "sentiment_score": -0.82,
+      "sla_hours": 4,
+      "source_citation": "Rating analysts downgraded Deccan Metro Realty Corp. long-term bank facilities from BBB to BB+ citing slow occupancy ramp-up in flagship commercial towers."
+    }
+  ],
+  "metadata": {
+    "as_of_date": "2026-12-31",
+    "author": "Devendra Singh Rajawat (devendrasinghr284)",
+    "consulting_practice": "Pinkraj Dev Consultancy Services Pvt. Ltd.",
+    "gemini_model": "offline-rule-extractor",
+    "mode": "offline",
+    "pipeline": "LLM-Based Financial News Summarization & Risk Triage"
+  }
+}
